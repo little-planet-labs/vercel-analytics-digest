@@ -1,4 +1,4 @@
-# Vercel Analytics Digest
+# Vercel Analytics Digest (LPL)
 
 [![GPL-3.0 License](https://img.shields.io/badge/license-GPL--3.0-blue.svg)](LICENSE)
 
